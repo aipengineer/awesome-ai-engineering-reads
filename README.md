@@ -446,3 +446,4 @@
        https://ravinkumar.com/GenAiGuidebook/
        https://towardsdatascience.com/advanced-retrieval-augmented-generation-from-theory-to-llamaindex-implementation-4de1464a9930
        https://srush.github.io/annotated-mamba/hard.html
+- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor-frontend) - AI monitoring dashboard for AI agents and LLMs. [Demo](https://flik2002.github.io/openclaw-monitor-frontend)
