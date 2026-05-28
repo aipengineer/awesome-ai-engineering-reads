@@ -208,6 +208,7 @@
 
 - [All the Hard Stuff Nobody Talks About when Building Products with LLMs](https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm)
 - [Building Defensible Products with LLMs](https://drive.google.com/file/d/1AOX4urZL1ac20MhnvEY2saDUmyR2vAOD/view)  
+- [Context Engineering: The Skill That Separates AI-Native Engineers](https://lab.aidevos.ai/context-engineering) — Practical framework for structuring information when working with AI models: 4 context types (structural, intent, state, constraint) × 3 levels of scope (per-prompt, session, system). Positions context architecture as the foundational skill for engineers working with real codebases.
 - [What Is ChatGPT Doing ... and Why Does It Work?](https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/)  
 - [Interpretable Machine Learning: Fundamental Principles and 10 Grand Challenges](https://arxiv.org/abs/2103.11251)
 
