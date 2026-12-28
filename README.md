@@ -115,6 +115,7 @@
 - [chatgpt-evaluation-01-2023](https://github.com/CLARIN-PL/chatgpt-evaluation-01-2023)
 - [Evaluating chatGPT](https://ehudreiter.com/2023/04/04/evaluating-chatgpt/)
 - [PromptBench: Towards Evaluating the Robustness of Large Language Models on Adversarial Prompts](https://arxiv.org/pdf/2306.04528.pdf)
+- [AI Evals: From Zero to Expert (Complete Course)](https://www.youtube.com/playlist?list=PLEdhRN98r9DU)
 
 ## LLM Prompting
 
